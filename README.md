@@ -1,5 +1,5 @@
 # ICLR_LinguisticCartography
-Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models
+## Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models
 
 # Keywords: 
 large language models, spatial representations, geospatial AI, interpretability, representational similarity analysis, geographic knowledge, cognitive maps, place-based GIS
